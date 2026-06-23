@@ -231,6 +231,41 @@ svg {
   font-size: 0.95rem;
 }
 
+.page-footer {
+  max-width: 1200px;
+  margin: 0 auto 40px;
+  padding: 0 20px 24px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.footer-link,
+.star-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: #dbeafe;
+  background: rgba(8, 20, 35, 0.8);
+  border: 1px solid rgba(125, 211, 252, 0.24);
+  border-radius: 999px;
+  padding: 10px 14px;
+  transition: transform 120ms ease, border-color 120ms ease;
+}
+
+.footer-link:hover,
+.star-link:hover {
+  transform: translateY(-1px);
+  border-color: rgba(125, 211, 252, 0.44);
+}
+
+.star-icon {
+  color: #fbbf24;
+  font-size: 1.1rem;
+}
+
 @media (max-width: 900px) {
   .automaton-layout,
   .stream-layout {
