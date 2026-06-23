@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aho-Corasick Visualizer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Pattern matching</p>
+          <h1>Aho-Corasick Algorithm Visualizer</h1>
+          <p class="subtitle">
+            Build a trie, inspect failure links, and test a letter stream against multiple patterns.
+          </p>
+        </div>
+        <button id="loadExample" class="secondary-btn">Load Example</button>
+      </header>
+
+      <section class="panel">
+        <div class="panel-header">
+          <h2>1. Enter patterns</h2>
+          <p>Separate words with commas, spaces, or new lines.</p>
+        </div>
+        <textarea id="patternInput" spellcheck="false">he she hers his her</textarea>
+        <div class="actions">
+          <button id="buildBtn">Build automaton</button>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <h2>2. Automaton view</h2>
+          <p>The trie and failure links are rendered below.</p>
+        </div>
+        <div id="stats" class="stats"></div>
+        <div class="automaton-layout">
+          <div id="buildTrace" class="trace-panel"></div>
+          <div class="graph-wrap">
+            <svg id="graph" viewBox="0 0 900 600" aria-label="Trie visualization"></svg>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <h2>3. Search a stream</h2>
+          <p>Enter a sequence of letters to see how the automaton moves state by state.</p>
+        </div>
+        <div class="stream-row">
+          <input id="streamInput" type="text" placeholder="Example: ushers" />
+          <button id="runBtn">Run stream</button>
+        </div>
+        <div class="stream-row">
+          <input id="charInput" type="text" maxlength="1" placeholder="Add one character" />
+          <button id="stepBtn">Add character</button>
+        </div>
+        <div id="streamSummary" class="stream-summary"></div>
+        <div class="stream-layout">
+          <div id="searchTrace" class="trace-panel"></div>
+          <div class="graph-wrap search-graph-wrap">
+            <svg id="searchGraph" viewBox="0 0 900 600" aria-label="Search trie visualization"></svg>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
