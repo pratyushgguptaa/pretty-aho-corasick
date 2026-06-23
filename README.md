@@ -11,7 +11,7 @@ A simple, interactive web app for visualizing the Aho-Corasick string matching a
 
 ## Run locally
 
-Open [index.html](index.html) in your browser, or serve the project folder with any static file server.
+Open [link]([index.html](https://pratyushgguptaa.github.io/pretty-aho-corasick/)) in your browser, or serve the project folder with any static file server.
 
 ## Tech stack
 
